@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1762260847628,
+      "tag": "0000_concerned_prism",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1762261299469,
+      "tag": "0001_youthful_paibok",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1762262765390,
+      "tag": "0002_lazy_masked_marvel",
+      "breakpoints": true
+    }
+  ]
+}
